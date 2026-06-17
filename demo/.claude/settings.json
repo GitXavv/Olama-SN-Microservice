@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Bash(mvn -version)",
+      "Bash(./mvnw -version)",
+      "Bash(mkdir -p \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\eureka-serveur\\\\src\\\\main\\\\java\\\\com\\\\model\\\\eureka\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\eureka-serveur\\\\src\\\\main\\\\resources\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\eureka-serveur\\\\src\\\\test\\\\java\\\\com\\\\model\\\\eureka\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\eureka-serveur\\\\.mvn\\\\wrapper\")",
+      "Bash(cp \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\demo\\\\.mvn\\\\wrapper\\\\maven-wrapper.properties\" \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\eureka-serveur\\\\.mvn\\\\wrapper\\\\maven-wrapper.properties\")",
+      "Bash(cp \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\demo\\\\mvnw\" \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\eureka-serveur\\\\mvnw\")",
+      "Bash(cp \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\demo\\\\mvnw.cmd\" \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\eureka-serveur\\\\mvnw.cmd\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\service-produit\\\\src\\\\main\\\\java\\\\com\\\\model\\\\produit\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\service-produit\\\\src\\\\main\\\\resources\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\service-produit\\\\src\\\\test\\\\java\\\\com\\\\model\\\\produit\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\service-produit\\\\.mvn\\\\wrapper\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\gateway\\\\src\\\\main\\\\java\\\\com\\\\model\\\\gateway\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\gateway\\\\src\\\\main\\\\resources\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\gateway\\\\src\\\\test\\\\java\\\\com\\\\model\\\\gateway\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\gateway\\\\.mvn\\\\wrapper\")",
+      "Bash(cp \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\demo\\\\.mvn\\\\wrapper\\\\maven-wrapper.properties\" \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\service-produit\\\\.mvn\\\\wrapper\\\\maven-wrapper.properties\")",
+      "Bash(cp \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\demo\\\\mvnw\" \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\service-produit\\\\mvnw\")",
+      "Bash(cp \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\demo\\\\mvnw.cmd\" \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\service-produit\\\\mvnw.cmd\")",
+      "Bash(cp \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\demo\\\\.mvn\\\\wrapper\\\\maven-wrapper.properties\" \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\gateway\\\\.mvn\\\\wrapper\\\\maven-wrapper.properties\")",
+      "Bash(cp \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\demo\\\\mvnw\" \"c:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\gateway\\\\mvnw\")",
+      "PowerShell(Rename-Item -Path \"C:\\\\Users\\\\Xavv\\\\Documents\\\\GitHub\\\\Micro-modele\\\\demo\" -NewName \"service-utilisateur\" -ErrorAction SilentlyContinue)",
+      "PowerShell($LASTEXITCODE)",
+      "Bash(mkdir -p \"/c/Users/Xavv/Documents/GitHub/Micro-modele/service-commande/.mvn/wrapper\")",
+      "Bash(cp \"/c/Users/Xavv/Documents/GitHub/Micro-modele/demo/.mvn/wrapper/maven-wrapper.properties\" \"/c/Users/Xavv/Documents/GitHub/Micro-modele/service-commande/.mvn/wrapper/maven-wrapper.properties\")",
+      "Bash(echo \"Suppression OK\")",
+      "Bash(./mvnw install:install-file -Dfile=C:/Users/Xavv/Documents/mysql-connector-java-8.0.13.jar -DgroupId=mysql -DartifactId=mysql-connector-java -Dversion=8.0.13 -Dpackaging=jar)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\Xavv\\Documents\\GitHub\\Micro-modele\\eureka-serveur",
+      "c:\\Users\\Xavv\\Documents\\GitHub\\Micro-modele\\service-produit",
+      "c:\\Users\\Xavv\\Documents\\GitHub\\Micro-modele\\gateway",
+      "c:\\Users\\Xavv\\Documents\\GitHub\\Micro-modele"
+    ]
+  }
+}

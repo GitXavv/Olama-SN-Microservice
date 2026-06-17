@@ -1,0 +1,23 @@
+# Fichiers de configuration locale (ne pas committer)
+SETUP.md
+**/SETUP.md
+DOCKER.md
+**/DOCKER.md
+
+# Données H2 générées au démarrage
+data/
+**/data/
+
+# Build Maven
+target/
+**/target/
+
+# IDE IntelliJ
+.idea/
+**/.idea/
+*.iml
+**/*.iml
+
+# OS
+.DS_Store
+Thumbs.db
